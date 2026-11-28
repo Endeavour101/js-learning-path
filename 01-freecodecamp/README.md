@@ -370,17 +370,17 @@ Variables and Strings
 
 - [x] Build a Plant Nursery Catalog, Completed, Workshop
 
-- [ ] JavaScript Maps and Sets Review, Not started, Review
+- [x] JavaScript Maps and Sets Review, Not started, Review
 
-- [ ] JavaScript Maps and Sets Quiz, Not started, Quiz
+- [x] JavaScript Maps and Sets Quiz, Completed, Quiz
 
-- [ ] Build a Voting System, Not started, Certification Project
+- [x] Build a Voting System, Completed, Certification Project
 
 localStorage and CRUD Operations
 
-- [ ] Working with Client-Side Storage and CRUD Operations, Not started, Theory
+- [x] Working with Client-Side Storage and CRUD Operations, Completed, Theory
 
-- [ ] Build a Todo App using Local Storage, Not started, Workshop
+- [x] Build a Todo App using Local Storage, Completed, Workshop
 
 - [ ] Build a Bookmark Manager App, Not started, Lab
 
