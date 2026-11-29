@@ -382,7 +382,7 @@ localStorage and CRUD Operations
 
 - [x] Build a Todo App using Local Storage, Completed, Workshop
 
-- [ ] Build a Bookmark Manager App, Not started, Lab
+- [x] Build a Bookmark Manager App, Completed, Lab
 
 - [ ] Local Storage and CRUD Review, Not started, Review
 
