@@ -384,14 +384,15 @@ localStorage and CRUD Operations
 
 - [x] Build a Bookmark Manager App, Completed, Lab
 
-- [ ] Local Storage and CRUD Review, Not started, Review
+- [x] Local Storage and CRUD Review, Completed, Review
 
-- [ ] Local Storage and CRUD Quiz, Not started, Quiz
+- [x] Local Storage and CRUD Quiz, Completed, Quiz
+
       Classes
 
-- [ ] Understanding How to Work with Classes in JavaScript, Not started, Theory
+- [x] Understanding How to Work with Classes in JavaScript, Completed, Theory
 
-- [ ] Build a Shopping Cart, Not started, Workshop
+- [x] Build a Shopping Cart, Completed, Workshop
 
 - [ ] Build a Project Idea Board, Not started, Lab
 
