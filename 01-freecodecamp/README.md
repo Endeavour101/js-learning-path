@@ -394,7 +394,7 @@ localStorage and CRUD Operations
 
 - [x] Build a Shopping Cart, Completed, Workshop
 
-- [ ] Build a Project Idea Board, Not started, Lab
+- [x] Build a Project Idea Board, Completed, Lab
 
 - [ ] JavaScript Classes Review, Not started, Review
 
