@@ -396,11 +396,12 @@ localStorage and CRUD Operations
 
 - [x] Build a Project Idea Board, Completed, Lab
 
-- [ ] JavaScript Classes Review, Not started, Review
+- [x] JavaScript Classes Review, Completed, Review
 
-- [ ] JavaScript Classes Quiz, Not started, Quiz
+- [x] JavaScript Classes Quiz, Completed, Quiz
 
       Build a Bank Account Management Program, Not started, Certification Project
+
        Recursion
 
 - [ ] Understanding Recursion and the Call Stack, Not started, Theory
@@ -418,11 +419,12 @@ localStorage and CRUD Operations
 - [ ] Recursion Review, Not started, Review
 
 - [ ] Recursion Quiz, Not started, Quiz
+
       Data Structures
 
-- [ ] Working with Common Data Structures, Not started, Theory
+- [x] Working with Common Data Structures, Completed, Theory
 
-- [ ] Build a Linked List, Not started, Workshop
+- [x] Build a Linked List, Completed, Workshop
 
 - [ ] Implement Linked List Operations, Not started, Lab
 
