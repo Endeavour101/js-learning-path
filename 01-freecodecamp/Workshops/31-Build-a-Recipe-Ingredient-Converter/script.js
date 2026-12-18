@@ -1,0 +1,10 @@
+const conversionTable = {
+  cup: {
+    gram: 240,
+    ounce: 8.0,
+    teaspoon: 48,
+  },
+  gram: { cup: 1 / 240, ounce: 0.0353, teaspoon: 0.2 },
+  ounce: { cup: 0.125, gram: 28.35, teaspoon: 6 },
+  teaspoon: { cup: 1 / 48, gram: 5, ounce: 0.167 },
+};

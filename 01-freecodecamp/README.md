@@ -471,6 +471,7 @@ localStorage and CRUD Operations
 - [ ] Graphs and Trees Review, Not started, Review
 
 - [ ] Graphs and Trees Quiz, Not started, Quiz
+
       Dynamic Programming
 
 - [ ] Understanding Dynamic Programming, Not started, Theory
@@ -485,9 +486,9 @@ localStorage and CRUD Operations
 
       Functional Programming
 
-- [ ] Understanding Functional Programming, Not started, Theory
+- [x] Understanding Functional Programming, Completed, Theory
 
-- [ ] Build a Recipe Ingredient Converter, Not started, Workshop
+- [x] Build a Recipe Ingredient Converter, Completed, Workshop
 
 - [ ] Build an Optional Arguments Sum Function, Not started, Lab
 
@@ -496,11 +497,12 @@ localStorage and CRUD Operations
 - [ ] JavaScript Functional Programming Review, Not started, Review
 
 - [ ] JavaScript Functional Programming Quiz, Not started, Quiz
+
       Asynchronous JavaScript
 
-- [ ] Understanding Asynchronous Programming, Not started, Theory
+- [x] Understanding Asynchronous Programming, Completed, Theory
 
-- [ ] Build an fCC Authors Page, Not started, Workshop
+- [x] Build an fCC Authors Page, Completed, Workshop
 
 - [ ] Build an fCC Forum Leaderboard, Not started, Lab
 
