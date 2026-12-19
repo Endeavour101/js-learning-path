@@ -504,12 +504,12 @@ localStorage and CRUD Operations
 
 - [x] Build an fCC Authors Page, Completed, Workshop
 
-- [ ] Build an fCC Forum Leaderboard, Not started, Lab
+- [x] Build an fCC Forum Leaderboard, Completed, Lab
 
-- [ ] Asynchronous JavaScript Review, Not started, Review
+- [x] Asynchronous JavaScript Review, Completed, Review
 
-- [ ] Asynchronous JavaScript Quiz, Not started, Quiz
-      Build a Weather App, Not started, Certification Project  
+- [x] Asynchronous JavaScript Quiz, Completed, Quiz
+      Build a Weather App, Not started, Certification Project
        JavaScript Review, Not started, Review
 
 Exam
