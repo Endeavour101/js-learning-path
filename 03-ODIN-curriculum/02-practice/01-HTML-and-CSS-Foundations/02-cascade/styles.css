@@ -1,0 +1,7 @@
+#parent {
+  color: red;
+}
+
+.has-own-color {
+  color: blue;
+}

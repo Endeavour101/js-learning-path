@@ -1,0 +1,52 @@
+/* * {
+  color: purple;
+} */
+
+/* div {
+  color: white;
+} */
+
+.alert-text {
+  color: red;
+}
+
+#title {
+  background-color: red;
+}
+
+.read,
+.unread {
+  color: white;
+  background-color: black;
+  /* several unique declarations */
+}
+
+.read {
+  size: 2;
+  /* several unique declarations */
+}
+
+.unread {
+  size: 9;
+  /* several unique declarations */
+}
+
+.subsection.header {
+  color: red;
+}
+
+.subsection.header-lead {
+  color: red;
+}
+
+.subsection#preview-lead {
+  color: blue;
+}
+
+/* .ancestor .contents {
+  background-color: yellow;
+} */
+
+.ancestor > .contents {
+  background-color: yellow;
+}

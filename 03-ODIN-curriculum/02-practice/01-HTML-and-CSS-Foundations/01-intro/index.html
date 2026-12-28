@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="one">DIV ONE</div>
+    <div class="two">DIV TWO</div>
+    <div class="three">DIV THREE</div>
+
+    <div class="ancestor">
+      <p>AAA</p>
+      <div class="contents">
+        <p>BBB</p>
+        <div class="contents">
+          <p>CCC</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="contents"></div>
+
+    <div>
+      <div class="subsection header-lead">Latest Posts</div>
+      <p class="subsection" id="preview-lead">
+        This is where a preview for a post might go.
+      </p>
+    </div>
+
+    <div>
+      <div class="subsection header">Latest Posts</div>
+      <p class="subsection preview">
+        This is where a preview for a post might go.
+      </p>
+    </div>
+
+    <div id="title">My Awesome 90's Page</div>
+
+    <div class="alert-text">Please agree to our terms of service.</div>
+    <div>Hello, World!</div>
+    <div>Hello again!</div>
+    <p>Hi...</p>
+    <div>Okay, bye.</div>
+
+    <h1>Hello World!</h1>
+    <ul>
+      <li>Tomatoes</li>
+      <li>Banana</li>
+      <li>Coca Cola</li>
+    </ul>
+    <ol>
+      <li>Wake Up</li>
+      <li>Make Breakfast</li>
+      <li>Go To School</li>
+    </ol>
+    <ul>
+      <li>Tokio</li>
+      <li>London</li>
+      <li>Paris</li>
+    </ul>
+    <ol>
+      <li>aaaa</li>
+      <li>bbbb</li>
+      <li>cccc</li>
+    </ol>
+    <td>
+      <tr>
+        AAA
+      </tr>
+      <tr>
+        BBB
+      </tr>
+    </td>
+    <br />
+    <a
+      href="https://www.theodinproject.com/about"
+      target="_blank"
+      rel="noreferrer"
+      >About The Odin Project</a
+    >
+    <a href="./pages/about.html" target="_blank">about ODIN</a>
+    <!-- <img src="https://www.theodinproject.com/mstile-310x310.png" /> -->
+    <img src="./images/dog.png" alt="dog" height="310" width="310" />
+    <img src="../images/dog.png" alt="dog" />
+  </body>
+</html>
+
+<!-- 
+noopener: Prevents the new tab from accessing the original page, which would have opened the possibility of phishing attacks like tabnabbing. Modern browsers all set this automatically for any links that have target="_blank", but you will often still see this manually set for historic browser compatibility.
+noreferrer: The same as noopener but also prevents certain details about the original page from being passed to the new page; referrer information is not always desirable to share.
+-->
