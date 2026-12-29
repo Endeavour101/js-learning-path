@@ -1,0 +1,231 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(83, 75, 114);
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.header {
+  display: flex;
+  height: 72px;
+}
+
+.ul-links {
+  display: flex;
+  flex-direction: row;
+  font-size: 18px; /* Increase from 14px to make the link text larger */
+  color: #e5e7eb;
+  padding: 0;
+  gap: 24px; /* Adjust space between each <li> item */
+}
+
+.ul-links a {
+  display: block;
+  padding: 8px 12px; /* Makes each link box taller and wider */
+}
+
+li {
+  padding: 0px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 900;
+  color: #f9faf8;
+}
+
+.hero-text {
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1.1; /* !!! */
+  padding: 0;
+  margin: 0;
+  color: #f9faf8;
+}
+
+.hero-subtext {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.about-site,
+.header {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.about-site {
+  display: flex;
+  padding-top: 80px;
+  padding-bottom: 100px;
+  gap: 48px; /* Minimum gap so text never touches the image when resizing */
+}
+
+.sign-up-btn {
+  background-color: #3882f6;
+  color: #f9faf8;
+  border: none; /* Removes the default 3D browser button border */
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 8px 32px;
+  cursor: pointer;
+  white-space: nowrap; /* Forces "Sign up" to stay on one single line */
+  flex-shrink: 0; /* Stops Flexbox from squishing the button when text on the left is long */
+}
+
+.bordered-btn {
+  border: 2px solid #f9faf8;
+}
+
+.intro-image {
+  width: 380px;
+  height: auto;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  align-items: flex-start; /* Stops the Sign Up button from stretching full-width */
+  gap: 12px; /* Even vertical spacing between title, subtext, and button */
+}
+
+.line-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover; /* Crops the building photos into clean squares without stretching. Prevents your forest photo from looking squished */
+  border: 4px solid #3882f6; /* The exact blue border from the target image */
+  border-radius: 16px;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+}
+
+.information {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: white;
+  padding: 48px 24px 96px; /* Extra bottom padding matches the whitespace in the target */
+  box-sizing: border-box;
+}
+
+.info-title {
+  display: flex;
+  font-weight: 900px;
+  margin: 0 0 48px 0;
+}
+
+.info-cards {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap; /* Lets cards wrap neatly on smaller screens */
+  margin-top: 32px;
+}
+
+.footer {
+  margin-top: auto; /* Absorbs all leftover space above the footer */
+  padding: 36px 24px;
+  text-align: center;
+  color: #e5e7eb;
+  font-size: 18px;
+}
+
+.card {
+  width: 150px; /* Forces the text below to wrap to the exact width of the square */
+  /* max-width: 150px; /* Keeps the caption text wrapped to the exact width of the image * */
+  align-items: center;
+}
+
+.card div {
+  text-align: center;
+}
+
+.message {
+  background-color: #e5e7eb;
+  width: 100%;
+  padding: 96px 24px;
+  box-sizing: border-box;
+}
+
+.message-container {
+  display: flex;
+  max-width: 750px;
+  margin: 0 auto; /* Centers the 750px quote box in the middle of the page. !!! it must be always accompanied by width or max-width: regardless if display: flex; or not */
+  flex-direction: column;
+}
+
+.quotation {
+  font-size: 36px;
+  font-style: italic;
+  font-weight: 300;
+  color: #1f2937;
+}
+
+.author {
+  align-self: flex-end; /* Pushes just the author to the bottom-right of the quote */
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.info-title h2 {
+  font-size: 36px;
+  font-weight: 900;
+  color: #1f2937; /* Dark navy text so the text shows up on the white background */
+  margin: 0;
+}
+
+.call-outer-container {
+  background-color: white;
+  width: 100%;
+  padding: 80px 24px; /* Creates white space above, below, and on the sides */
+  box-sizing: border-box;
+}
+
+.call-inner-container {
+  background-color: #3882f6;
+  width: 100%;
+  max-width: 900px; /* Responsive cap instead of rigid width: 900px */
+  margin: 0 auto; /* Centers the blue box inside the white section */
+  padding: 48px 96px; /* Adds margin/breathing room INSIDE the blue box around your text */
+  border: none;
+  border-radius: 8px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.call-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f9faf8;
+}
+
+.call-subtext {
+  font-size: 18px;
+  color: #e5e7eb;
+}
