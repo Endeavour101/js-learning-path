@@ -1,4 +1,4 @@
-const calculateArea = (width, height) => {
+/* const calculateArea = (width, height) => {
   return width * height;
 }; 
 
@@ -90,4 +90,14 @@ function minNumber (n1, n2) {
 
 console.log(minNumber (2, 5));
 console.log(minNumber (3, -1));
-console.log(minNumber (1, 1));
+console.log(minNumber (1, 1)); */
+
+function num() {
+  let c = 30;
+  a();
+  function a() {
+    console.log(c);
+  }
+}
+//console.log(c);
+num();
